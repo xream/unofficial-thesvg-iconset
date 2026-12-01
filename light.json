@@ -1058,6 +1058,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/whatsapp/light.svg",
+      "license": "brand-use"
+    },
+    {
       "name": "Whop",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/whop/light.svg",
       "license": "MIT"
