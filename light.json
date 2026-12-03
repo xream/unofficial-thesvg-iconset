@@ -63,6 +63,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Attio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/attio/light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Avanza Bank",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/avanza/light.svg",
       "license": "Unknown"
@@ -163,9 +168,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Coralogix",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/coralogix/light.svg",
+      "license": "Trademark of Coralogix. Used for identification under nominative fair use."
+    },
+    {
       "name": "Countly",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/countly/light.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Curio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/curio/light.svg",
+      "license": "Trademark of Curio. Used for identification under nominative fair use."
     },
     {
       "name": "CurseForge",
@@ -193,9 +208,19 @@
       "license": "MIT"
     },
     {
+      "name": "Depot",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/depot/light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Devto",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/devto/light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Docker (New)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-new/light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Documenso",
@@ -293,6 +318,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "FromKai",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fromkai/light.svg",
+      "license": "Trademark of FromKai. Used for identification under nominative fair use."
+    },
+    {
       "name": "General Translation",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/general-translation/light.svg",
       "license": "Custom — General Translation brand assets, submitted by its designer; trademark of General Translation"
@@ -301,6 +331,11 @@
       "name": "GE Vernova",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gevernova/light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Ghosting",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ghosting/light.svg",
+      "license": "Trademark of Ghosting. Used for identification under nominative fair use."
     },
     {
       "name": "GitHub",
@@ -418,6 +453,11 @@
       "license": "MIT"
     },
     {
+      "name": "jcode",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/jcode/light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "jQuery",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/jquery/light.svg",
       "license": "CC0-1.0"
@@ -451,6 +491,11 @@
       "name": "Layers",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/layers/light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Layerwise",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/layerwise/light.svg",
+      "license": "Trademark of Layerwise. Used for identification under nominative fair use."
     },
     {
       "name": "Lumin",
@@ -758,6 +803,11 @@
       "license": "CC-BY-SA-4.0"
     },
     {
+      "name": "Radius",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/radius/light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Radix UI",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/radix-ui/light.svg",
       "license": "CC0-1.0"
@@ -811,6 +861,11 @@
       "name": "Resend",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/resend/light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Retain",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/retain/light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Roblox",
@@ -893,6 +948,16 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "TanStack",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tanstack/light.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Tapetide",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tapetide/light.svg",
+      "license": "Trademark of Tapetide. Used for identification under nominative fair use."
+    },
+    {
       "name": "Tata Consultancy Services",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tata-consultancy-services/light.svg",
       "license": "Trademark"
@@ -973,9 +1038,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Twingate",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/twingate/light.svg",
+      "license": "Trademark of Twingate. Used for identification under nominative fair use."
+    },
+    {
       "name": "TypeGPU",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/typegpu/light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "TypeSafe AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/typesafe-ai/light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Uber",

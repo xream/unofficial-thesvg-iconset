@@ -8,6 +8,11 @@
   "trademarkNotice": "Icon names, logos, and trademarks are property of their respective owners. This iconset is not affiliated with, endorsed by, or sponsored by those owners.",
   "icons": [
     {
+      "name": "AccuKnox",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/accuknox/wordmark-light.svg",
+      "license": "Trademark of AccuKnox. Used for identification under nominative fair use."
+    },
+    {
       "name": "ahooks",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ahooks/wordmark-light.svg",
       "license": "MIT"
@@ -56,6 +61,11 @@
       "name": "Astro",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/astro/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Attio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/attio/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Avanza Bank",
@@ -128,6 +138,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Coralogix",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/coralogix/wordmark-light.svg",
+      "license": "Trademark of Coralogix. Used for identification under nominative fair use."
+    },
+    {
       "name": "CoreDNS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/coredns/wordmarkLight.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
@@ -141,6 +156,11 @@
       "name": "Crunchyroll",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/crunchyroll/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Curio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/curio/wordmark-light.svg",
+      "license": "Trademark of Curio. Used for identification under nominative fair use."
     },
     {
       "name": "CurseForge",
@@ -161,6 +181,16 @@
       "name": "Deno",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/deno/wordmark-light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Depot",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/depot/wordmark-light.svg",
+      "license": "Trademark"
+    },
+    {
+      "name": "Docker (New)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-new/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Docus",
@@ -233,9 +263,29 @@
       "license": "MIT"
     },
     {
+      "name": "Format",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/format/wordmark-light.svg",
+      "license": "Trademark of Format. Used for identification under nominative fair use."
+    },
+    {
+      "name": "FromKai",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fromkai/wordmark-light.svg",
+      "license": "Trademark of FromKai. Used for identification under nominative fair use."
+    },
+    {
+      "name": "fx",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fx/wordmark-light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "General Translation",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/general-translation/wordmark-light.svg",
       "license": "Custom — General Translation brand assets, submitted by its designer; trademark of General Translation"
+    },
+    {
+      "name": "Ghosting",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ghosting/wordmark-light.svg",
+      "license": "Trademark of Ghosting. Used for identification under nominative fair use."
     },
     {
       "name": "Ghostty",
@@ -368,6 +418,11 @@
       "license": "MIT"
     },
     {
+      "name": "Kiro",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kiro/wordmark-light.svg",
+      "license": "Unknown"
+    },
+    {
       "name": "KubeEdge",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kubeedge/wordmarkLight.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
@@ -383,6 +438,11 @@
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
     },
     {
+      "name": "Layerwise",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/layerwise/wordmark-light.svg",
+      "license": "Trademark of Layerwise. Used for identification under nominative fair use."
+    },
+    {
       "name": "Leap Wallet",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/leap-wallet/wordmark-light.svg",
       "license": "MIT"
@@ -396,6 +456,11 @@
       "name": "Link",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/link/wordmark-light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "LogBrew",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/logbrew/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "LottieFiles",
@@ -618,6 +683,11 @@
       "license": "MIT"
     },
     {
+      "name": "Radius",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/radius/wordmark-light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Rallly",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rallly/wordmarkLight.svg",
       "license": "AGPL-3.0"
@@ -635,6 +705,11 @@
     {
       "name": "React",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/react/wordmark-light.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/reddit/wordmark-light.svg",
       "license": "CC0-1.0"
     },
     {
@@ -661,6 +736,11 @@
       "name": "Resend",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/resend/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Retain",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/retain/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Rybbit",
@@ -715,6 +795,11 @@
     {
       "name": "Tailwind CSS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tailwind-css/wordmark-light.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "TanStack",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tanstack/wordmark-light.svg",
       "license": "CC0-1.0"
     },
     {
@@ -778,9 +863,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Twingate",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/twingate/wordmark-light.svg",
+      "license": "Trademark of Twingate. Used for identification under nominative fair use."
+    },
+    {
       "name": "TypeGPU",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/typegpu/wordmark-light.svg",
       "license": "MIT"
+    },
+    {
+      "name": "TypeSafe AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/typesafe-ai/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Upstash",
@@ -801,6 +896,11 @@
       "name": "Vercel",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vercel/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "VRAMGlass",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vramglass/wordmark-light.svg",
+      "license": "Trademark of VRAMGlass. Used for identification under nominative fair use."
     },
     {
       "name": "Walmart",
@@ -836,6 +936,11 @@
       "name": "Wix",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/wix/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Xquik",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/xquik/wordmark-light.svg",
+      "license": "Trademark of Xquik. Used for identification under nominative fair use."
     },
     {
       "name": "Yapi Kredi",

@@ -178,6 +178,11 @@
       "license": "MIT"
     },
     {
+      "name": "AgentZ",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/agentz/default.svg",
+      "license": "Trademark of AgentZ. Used for identification under nominative fair use."
+    },
+    {
       "name": "Air Algérie",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/air-algerie/default.svg",
       "license": "Unknown"
@@ -195,6 +200,11 @@
     {
       "name": "AirVPN",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/airvpn-badge/default.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "AI SDK",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aisdk/default.svg",
       "license": "CC0-1.0"
     },
     {
@@ -263,9 +273,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Allianz",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/allianz/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Allianz."
+    },
+    {
       "name": "AllMyLinks",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/allmylinks-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Alphabet",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/alphabet/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Alphabet."
     },
     {
       "name": "Alpine.js",
@@ -488,14 +508,29 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "ASICS",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/asics/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of ASICS."
+    },
+    {
       "name": "Asklepios",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/asklepios-badge/default.svg",
       "license": "CC0-1.0"
     },
     {
+      "name": "ASML",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/asml/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of ASML."
+    },
+    {
       "name": "Assembla",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/assembla/default.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Aston Martin Lagonda",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aston-martin-lagonda/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Aston Martin Lagonda."
     },
     {
       "name": "AstraZeneca",
@@ -548,11 +583,6 @@
       "license": "MIT"
     },
     {
-      "name": "Attio",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/attio/default.svg",
-      "license": "Trademark"
-    },
-    {
       "name": "Audition",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/audition/default.svg",
       "license": "brand-use"
@@ -581,6 +611,11 @@
       "name": "authentik",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/authentik-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Authier",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/authier/default.svg",
+      "license": "Trademark of Authier. Used for identification under nominative fair use."
     },
     {
       "name": "Authing",
@@ -746,6 +781,11 @@
       "name": "Basilisk",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/basilisk/default.svg",
       "license": "MPL-2.0"
+    },
+    {
+      "name": "Baskin-Robbins",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/baskin-robbins/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Baskin-Robbins."
     },
     {
       "name": "Batchfile",
@@ -993,6 +1033,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "BlackRock",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blackrock/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of BlackRock."
+    },
+    {
       "name": "Blesta",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blesta-badge/default.svg",
       "license": "CC0-1.0"
@@ -1006,6 +1051,11 @@
       "name": "Blitz",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blitz/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Blizzard Entertainment",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blizzard-entertainment/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Blizzard Entertainment."
     },
     {
       "name": "Blockstream Green",
@@ -1148,6 +1198,11 @@
       "license": "brand-use"
     },
     {
+      "name": "Bridgestone",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/bridgestone/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Bridgestone."
+    },
+    {
       "name": "British Computer Society",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/british-computer-society-badge/default.svg",
       "license": "CC0-1.0"
@@ -1288,6 +1343,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Canon",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/canon/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Canon."
+    },
+    {
       "name": "Canonical Juju",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/canonical-juju/default.svg",
       "license": "Apache-2.0"
@@ -1383,6 +1443,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Casio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/casio/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Casio."
+    },
+    {
       "name": "Apache Cassandra",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/cassandra/default.svg",
       "license": "brand-use"
@@ -1406,6 +1471,11 @@
       "name": "Certbot",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/certbot/default.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Chanel",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/chanel/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Chanel."
     },
     {
       "name": "Character AI",
@@ -1446,6 +1516,11 @@
       "name": "Checkmate",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/checkmate/default.svg",
       "license": "Trademark of BlueWave Labs. Used for identification under nominative fair use."
+    },
+    {
+      "name": "Chevron",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/chevron/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Chevron."
     },
     {
       "name": "chezmoi",
@@ -1746,6 +1821,11 @@
       "name": "Conductor",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/conductor/default.svg",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "Confident AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/confidentai/default.svg",
+      "license": "Trademark of Confident AI. Used for identification under nominative fair use."
     },
     {
       "name": "Confluence",
@@ -2143,6 +2223,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Devin",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/devin/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "DevSpace",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/devspace/default.svg",
       "license": "Apache-2.0"
@@ -2443,6 +2528,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Earendil",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/earendil/default.svg",
+      "license": "Trademark of Earendil. Used for identification under nominative fair use."
+    },
+    {
       "name": "Easy!Appointments",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/easy-appointments/default.svg",
       "license": "Trademark of Easy!Appointments. Used for identification under nominative fair use."
@@ -2493,6 +2583,11 @@
       "license": "Trademark"
     },
     {
+      "name": "egui",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/egui/default.svg",
+      "license": "Trademark of egui. Used for identification under nominative fair use."
+    },
+    {
       "name": "El Corte Inglés",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/el-corte-ingles/default.svg",
       "license": "Trademark of El Corte Inglés, S.A. Used for identification under nominative fair use."
@@ -2501,6 +2596,11 @@
       "name": "Elastic",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/elastic-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Electrolux",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/electrolux/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Electrolux."
     },
     {
       "name": "Electronic Arts",
@@ -2531,6 +2631,11 @@
       "name": "Ember",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ember/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Embraer",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/embraer/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Embraer."
     },
     {
       "name": "Encore",
@@ -3013,6 +3118,11 @@
       "license": "brand-use"
     },
     {
+      "name": "Forbes",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/forbes/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Forbes."
+    },
+    {
       "name": "Format JSON Online",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/format-json-online/default.svg",
       "license": "MIT"
@@ -3268,6 +3378,11 @@
       "license": "Trademark"
     },
     {
+      "name": "GMM Grammy",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gmm-grammy/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of GMM Grammy."
+    },
+    {
       "name": "GMX",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gmx-badge/default.svg",
       "license": "CC0-1.0"
@@ -3448,6 +3563,11 @@
       "license": "brand-use"
     },
     {
+      "name": "GoPro",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gopro/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of GoPro."
+    },
+    {
       "name": "Gosuslugi",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gosuslugi-badge/default.svg",
       "license": "CC0-1.0"
@@ -3538,6 +3658,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Grupo Televisa",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/grupo-televisa/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Grupo Televisa."
+    },
+    {
       "name": "Guideline",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/guideline-badge/default.svg",
       "license": "CC0-1.0"
@@ -3551,6 +3676,11 @@
       "name": "Guilded",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/guilded-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Guinness World Records",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/guinness-world-records/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Guinness World Records."
     },
     {
       "name": "Gumroad",
@@ -4016,6 +4146,11 @@
       "name": "Illustrator (grayscale app icon)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/illustrator-grayscale-app-icon/default.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "IMAX",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imax/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of IMAX."
     },
     {
       "name": "Imba",
@@ -4678,14 +4813,14 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Kiro",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kiro/default.svg",
-      "license": "Unknown"
-    },
-    {
       "name": "KitKat",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kit-kat/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "kitty",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kitty/default.svg",
+      "license": "GPL-3.0-only"
     },
     {
       "name": "Kiva",
@@ -4766,6 +4901,11 @@
       "name": "Kualo",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kualo-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "KubeArmor",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/kubearmor/default.svg",
+      "license": "Trademark of KubeArmor. Used for identification under nominative fair use."
     },
     {
       "name": "Kubecost",
@@ -4921,6 +5061,11 @@
       "name": "LibreChat",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/librechat/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "LibreDB Studio",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/libredb-studio/default.svg",
+      "license": "Trademark of LibreDB Studio. Used for identification under nominative fair use."
     },
     {
       "name": "LibreNMS",
@@ -5108,6 +5253,11 @@
       "license": "Longbridge Brand Guidelines - non-commercial use only"
     },
     {
+      "name": "Los Angeles Times",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/los-angeles-times/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Los Angeles Times."
+    },
+    {
       "name": "Lottielab",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/lottielab/default.svg",
       "license": "MIT"
@@ -5166,6 +5316,11 @@
       "name": "M5Stack",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/m5stack/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Maersk",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/maersk/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Maersk."
     },
     {
       "name": "Maestro",
@@ -5236,6 +5391,11 @@
       "name": "Mailpit",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mailpit/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Major League Soccer",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/major-league-soccer/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Major League Soccer."
     },
     {
       "name": "MakeMyTrip",
@@ -5463,9 +5623,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Metro-Goldwyn-Mayer",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/metro-goldwyn-mayer/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Metro-Goldwyn-Mayer."
+    },
+    {
       "name": "MEXC",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mexc-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Michelin",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/michelin/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Michelin."
     },
     {
       "name": "MicroPython",
@@ -6013,6 +6183,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/muse/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "MuseScore Studio",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/musescore-studio/default.svg",
       "license": "CC0-1.0"
@@ -6176,6 +6351,16 @@
       "name": "Neowin",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/neowin-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Nereo",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/nereo/default.svg",
+      "license": "Trademark of Nereo. Used for identification under nominative fair use."
+    },
+    {
+      "name": "Nestlé",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/nestle/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Nestlé."
     },
     {
       "name": ".NET (Mono)",
@@ -6506,6 +6691,11 @@
       "name": "OLG",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/olg-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Omega",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/omega/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Omega."
     },
     {
       "name": "omg.lol",
@@ -6979,6 +7169,11 @@
     },
     {
       "name": "Philips",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/philips/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Philips."
+    },
+    {
+      "name": "Philips",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/philips-badge/default.svg",
       "license": "CC0-1.0"
     },
@@ -7086,6 +7281,11 @@
       "name": "Pitch",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pitch/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Pixar",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pixar/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Pixar."
     },
     {
       "name": "Pixelfed",
@@ -7288,6 +7488,11 @@
       "license": "MIT"
     },
     {
+      "name": "Prada",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prada/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Prada."
+    },
+    {
       "name": "Premiere",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/premiere/default.svg",
       "license": "MIT"
@@ -7356,6 +7561,11 @@
       "name": "Procure",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/procure/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/project-gutenberg/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Project Gutenberg."
     },
     {
       "name": "Promptfoo",
@@ -7443,6 +7653,11 @@
       "license": "MIT"
     },
     {
+      "name": "PwC",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pwc/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of PwC."
+    },
+    {
       "name": "Pylon",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pylon/default.svg",
       "license": "Trademark"
@@ -7486,6 +7701,11 @@
       "name": "QNAP",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/qnap-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "QRIS",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/qris/default.svg",
+      "license": "Trademark of QRIS. Used for identification under nominative fair use."
     },
     {
       "name": "Qt",
@@ -7838,6 +8058,16 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Rolling Stone",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rolling-stone/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Rolling Stone."
+    },
+    {
+      "name": "Rolls-Royce Motor Cars",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rolls-royce-motor-cars/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Rolls-Royce Motor Cars."
+    },
+    {
       "name": "Rollup",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rollupjs/default.svg",
       "license": "brand-use"
@@ -7938,6 +8168,11 @@
       "license": "MIT"
     },
     {
+      "name": "Saab",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/saab/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Saab."
+    },
+    {
       "name": "SafeLine",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/safeline/default.svg",
       "license": "Trademark of Chaitin Tech. Used for identification under nominative fair use."
@@ -8021,6 +8256,11 @@
       "name": "Scaleway",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/scaleway-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Scandinavian Airlines",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/scandinavian-airlines/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Scandinavian Airlines."
     },
     {
       "name": "Scanfile",
@@ -8126,6 +8366,11 @@
       "name": "SEONIB",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/seonib/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Seoul Broadcasting System",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/seoul-broadcasting-system/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Seoul Broadcasting System."
     },
     {
       "name": "Server-Eye",
@@ -8398,6 +8643,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Sony Music",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/sony-music/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Sony Music."
+    },
+    {
       "name": "Sophos",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/sophos-badge/default.svg",
       "license": "CC0-1.0"
@@ -8436,6 +8686,11 @@
       "name": "Speaches",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/speaches/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Spectr",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/spectr/default.svg",
+      "license": "Trademark of Spectr. Used for identification under nominative fair use."
     },
     {
       "name": "Speedscale",
@@ -8586,6 +8841,11 @@
       "name": "Steam",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/steam-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Stellantis",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/stellantis/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Stellantis."
     },
     {
       "name": "Stencil",
@@ -8938,6 +9198,11 @@
       "license": "MIT"
     },
     {
+      "name": "Texas Instruments",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/texas-instruments/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Texas Instruments."
+    },
+    {
       "name": "Tezos",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tezos/default.svg",
       "license": "CC0-1.0"
@@ -8953,9 +9218,19 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "The New Yorker",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/the-new-yorker/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of The New Yorker."
+    },
+    {
       "name": "The University of Chicago",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/the-university-of-chicago-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "The Wall Street Journal",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/the-wall-street-journal/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of The Wall Street Journal."
     },
     {
       "name": "TheHive",
@@ -9001,6 +9276,11 @@
       "name": "Tildes",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tildes-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "TIME",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/time/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of TIME."
     },
     {
       "name": "Time4VPS",
@@ -9051,6 +9331,11 @@
       "name": "Todoist",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/todoist-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Togg",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/togg/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Togg."
     },
     {
       "name": "Tokocrypto",
@@ -9263,6 +9548,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "TV Azteca",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tv-azteca/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of TV Azteca."
+    },
+    {
       "name": "Tweakers",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tweakers-badge/default.svg",
       "license": "CC0-1.0"
@@ -9373,6 +9663,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Universal Music Group",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/universal-music-group/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Universal Music Group."
+    },
+    {
       "name": "Unix",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/unix/default.svg",
       "license": "MIT"
@@ -9478,6 +9773,11 @@
       "license": "GPL-2.0"
     },
     {
+      "name": "Vans",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vans/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Vans."
+    },
+    {
       "name": "Vapi",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vapi/default.svg",
       "license": "Trademark"
@@ -9578,6 +9878,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "ViraStack",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/virastack/default.svg",
+      "license": "Trademark of ViraStack. Used for identification under nominative fair use."
+    },
+    {
       "name": "VirusTotal",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/virustotal-badge/default.svg",
       "license": "CC0-1.0"
@@ -9621,6 +9926,11 @@
       "name": "Vodafone",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vodafone-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Vogue",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/vogue/default.svg",
+      "license": "Public domain (logo not eligible for copyright). Trademark of Vogue."
     },
     {
       "name": "Void Linux",
