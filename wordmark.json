@@ -73,6 +73,11 @@
       "license": "Fair use"
     },
     {
+      "name": "Amux AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amux-ai/wordmark.svg",
+      "license": "Trademark of Amux AI. Used for identification under nominative fair use."
+    },
+    {
       "name": "Angular",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/angular/wordmark.svg",
       "license": "CC-BY-4.0"

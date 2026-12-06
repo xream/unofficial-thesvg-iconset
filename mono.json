@@ -708,6 +708,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Amux AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amux-ai/mono.svg",
+      "license": "Trademark of Amux AI. Used for identification under nominative fair use."
+    },
+    {
       "name": "ANA",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ana/mono.svg",
       "license": "CC0-1.0"
@@ -5666,6 +5671,11 @@
       "name": "Flux (black forest labs)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/flux-black-forest-labs/mono.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Fluxer",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fluxer/mono.svg",
+      "license": "CC0-1.0"
     },
     {
       "name": "Fly.io",

@@ -3074,11 +3074,6 @@
     },
     {
       "name": "Fluxer",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fluxer/default.svg",
-      "license": "CC0-1.0"
-    },
-    {
-      "name": "Fluxer",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/fluxer-badge/default.svg",
       "license": "CC0-1.0"
     },

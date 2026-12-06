@@ -33,6 +33,11 @@
       "license": "MIT"
     },
     {
+      "name": "Amux AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amux-ai/light.svg",
+      "license": "Trademark of Amux AI. Used for identification under nominative fair use."
+    },
+    {
       "name": "Anthropic",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/anthropic/light.svg",
       "license": "CC0-1.0"
