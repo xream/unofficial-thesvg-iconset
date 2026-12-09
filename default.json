@@ -48,6 +48,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "The A11Y Project",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/a11y-project/default.svg",
+      "license": "Trademark of The A11Y Project. Used for identification under nominative fair use."
+    },
+    {
       "name": "Abarth",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/abarth/default.svg",
       "license": "CC0-1.0"
@@ -836,6 +841,11 @@
       "name": "BBVA",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/bbva/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Be My Eyes",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/be-my-eyes/default.svg",
+      "license": "Trademark of Be My Eyes. Used for identification under nominative fair use."
     },
     {
       "name": "Beacon",
@@ -2763,6 +2773,11 @@
       "license": "MIT"
     },
     {
+      "name": "Evinced",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/evinced/default.svg",
+      "license": "Trademark of Evinced. Used for identification under nominative fair use."
+    },
+    {
       "name": "evoto",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/evoto/default.svg",
       "license": "Trademark"
@@ -4101,6 +4116,11 @@
       "name": "IDCloudHost",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/idcloudhost-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Idira",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/idira/default.svg",
+      "license": "Trademark of Palo Alto Networks. Used for identification under nominative fair use."
     },
     {
       "name": "IDrive",
@@ -6996,6 +7016,11 @@
       "name": "Ozon",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ozon/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Pa11y",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pa11y/default.svg",
+      "license": "Trademark of Pa11y. Used for identification under nominative fair use."
     },
     {
       "name": "Packagist",
