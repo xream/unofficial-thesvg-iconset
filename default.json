@@ -193,6 +193,11 @@
       "license": "Unknown"
     },
     {
+      "name": "Airchat",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/airchat/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Apache Airflow",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/airflow/default.svg",
       "license": "brand-use"
@@ -541,6 +546,11 @@
       "name": "AstraZeneca",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/astrazeneca/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Astro Engine",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/astro-engine/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Astronomer",
@@ -1468,6 +1478,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "CATIA",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/catia/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Celo",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/celo/default.svg",
       "license": "brand-use"
@@ -1566,6 +1581,11 @@
       "name": "Chronograf",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/chronograf/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Cider",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/cider/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Cinny",
@@ -2121,6 +2141,11 @@
       "name": "Danfo.js",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/danfo/default.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Darwinbox",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/darwinbox/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Dashlane",
@@ -5186,6 +5211,11 @@
       "name": "Litmus",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/litmus/default.svg",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "lLeve cargas",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/lleve-cargas/default.svg",
+      "license": "CC0-1.0"
     },
     {
       "name": "Lnk.Bio",

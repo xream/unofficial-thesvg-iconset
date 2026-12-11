@@ -4418,6 +4418,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Docker (New)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-new/mono.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Docs.rs",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docsdotrs/mono.svg",
       "license": "CC0-1.0"

@@ -868,6 +868,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Ordertracker",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ordertracker/dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Owncast",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/owncast/dark.svg",
       "license": "MIT"

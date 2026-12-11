@@ -548,6 +548,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ordertracker",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ordertracker/color.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "PaLM (Google)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/palm-google/color.svg",
       "license": "MIT"
