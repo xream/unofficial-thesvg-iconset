@@ -843,6 +843,11 @@
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
     },
     {
+      "name": "Together AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai/wordmark-light.svg",
+      "license": "MIT"
+    },
+    {
       "name": "TravelPerk",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/travelperk/wordmark-light.svg",
       "license": "MIT"

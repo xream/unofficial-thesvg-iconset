@@ -178,6 +178,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Blockstream",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blockstream/wordmark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Browserstack",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/browserstack/wordmark.svg",
       "license": "MIT"
@@ -423,8 +428,8 @@
       "license": "MIT"
     },
     {
-      "name": "Docker",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker/wordmark.svg",
+      "name": "Docker (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-legacy/wordmark.svg",
       "license": "CC0-1.0"
     },
     {
@@ -1138,8 +1143,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Netlify",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify/wordmark.svg",
+      "name": "Netlify (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify-legacy/wordmark.svg",
       "license": "CC0-1.0"
     },
     {
@@ -1311,6 +1316,11 @@
       "name": "OpenReplay",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/openreplay/wordmark.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Optimizely",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/optimizely/wordmark.svg",
+      "license": "Trademark"
     },
     {
       "name": "PagerDuty",
@@ -1766,6 +1776,11 @@
       "name": "Todoist",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/todoist/wordmark.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Together AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai/wordmark.svg",
+      "license": "MIT"
     },
     {
       "name": "Tomcat",

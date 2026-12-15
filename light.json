@@ -223,6 +223,11 @@
       "license": "MIT"
     },
     {
+      "name": "Docker",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker/light.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Docker (New)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-new/light.svg",
       "license": "Trademark"
@@ -608,6 +613,11 @@
       "license": "Fair Use"
     },
     {
+      "name": "Netlify",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify/light.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Newmont",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/newmont/light.svg",
       "license": "Unknown"
@@ -773,8 +783,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Prisma",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma/light.svg",
+      "name": "Prisma (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma-legacy/light.svg",
       "license": "CC0-1.0"
     },
     {
@@ -933,6 +943,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "SpaceXAI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/spacexai/light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Stately.ai",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/statelydotai/light.svg",
       "license": "MIT"
@@ -1020,6 +1035,11 @@
     {
       "name": "Together AI",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai/light.svg",
+      "license": "MIT"
+    },
+    {
+      "name": "Together AI (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai-legacy/light.svg",
       "license": "MIT"
     },
     {

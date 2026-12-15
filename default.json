@@ -183,6 +183,11 @@
       "license": "MIT"
     },
     {
+      "name": "Agent Skills",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/agent-skills/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "AgentZ",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/agentz/default.svg",
       "license": "Trademark of AgentZ. Used for identification under nominative fair use."
@@ -448,6 +453,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Appwrite",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/appwrite/default.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Arbitrum",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/arbitrum/default.svg",
       "license": "Trademark of Offchain Labs. Used for identification under nominative fair use."
@@ -591,6 +601,11 @@
       "name": "Atom",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/atom/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "AtomGit",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/atomgit/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "AT Protocol",
@@ -2066,11 +2081,6 @@
       "name": "CSGOFloat",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/csgofloat-badge/default.svg",
       "license": "CC0-1.0"
-    },
-    {
-      "name": "C#",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/csharp/default.svg",
-      "license": "MIT"
     },
     {
       "name": "CSS (New)",
@@ -3568,6 +3578,11 @@
       "license": "Trademark"
     },
     {
+      "name": "Google Translate (2026)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/google-translate-2026/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Google Vids (2026)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/google-vids-2026/default.svg",
       "license": "Trademark"
@@ -4548,6 +4563,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "Cluster Autoscaler",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-cluster-autoscaler/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "ClusterRole",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-clusterrole/default.svg",
       "license": "Apache-2.0"
@@ -4560,6 +4580,11 @@
     {
       "name": "ConfigMap",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-configmap/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Control Plane Node",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-control-plane-node/default.svg",
       "license": "Apache-2.0"
     },
     {
@@ -4715,6 +4740,11 @@
     {
       "name": "User",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-user/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Vertical Pod Autoscaler",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/k8s-vertical-pod-autoscaler/default.svg",
       "license": "Apache-2.0"
     },
     {
@@ -7593,6 +7623,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Prisma",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma/default.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Privacy",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/privacy-badge/default.svg",
       "license": "CC0-1.0"
@@ -7706,6 +7741,11 @@
       "name": "PwC",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pwc/default.svg",
       "license": "Public domain (logo not eligible for copyright). Trademark of PwC."
+    },
+    {
+      "name": "Pydantic",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pydantic/default.svg",
+      "license": "CC0-1.0"
     },
     {
       "name": "Pylon",
@@ -8211,6 +8251,11 @@
       "name": "RustFS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rustfs/default.svg",
       "license": "AGPL-3.0"
+    },
+    {
+      "name": "Rutube",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/rutube/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "RxJS",
@@ -10303,6 +10348,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "WizeBot",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/wizebot/default.svg",
+      "license": "MIT"
+    },
+    {
       "name": "woelkli",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/woelkli-badge/default.svg",
       "license": "CC0-1.0"
@@ -10528,6 +10578,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "ZecTrix",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zectrix/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Zendesk",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zendesk-badge/default.svg",
       "license": "CC0-1.0"
@@ -10606,6 +10661,11 @@
       "name": "ZTE",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zte/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "zx",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zx/default.svg",
+      "license": "Apache-2.0"
     },
     {
       "name": "Zyft",

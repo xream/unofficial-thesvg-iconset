@@ -98,6 +98,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Blockstream",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blockstream/wordmark-dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Buildpacks",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/buildpacks/wordmarkDark.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
@@ -961,6 +966,11 @@
       "name": "TiKV",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tikv/wordmarkDark.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
+    },
+    {
+      "name": "Together AI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai/wordmark-dark.svg",
+      "license": "MIT"
     },
     {
       "name": "TravelPerk",

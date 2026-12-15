@@ -38,6 +38,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "AI Hypercomputer",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-ai-hypercomputer/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "Ai Platform",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-ai-platform/default.svg",
       "license": "Apache-2.0"
@@ -45,6 +50,11 @@
     {
       "name": "Ai Platform Unified",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-ai-platform-unified/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "AlloyDB",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-alloydb/default.svg",
       "license": "Apache-2.0"
     },
     {
@@ -613,6 +623,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "Distributed Cloud",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-distributed-cloud/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "Document Ai",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-document-ai/default.svg",
       "license": "Apache-2.0"
@@ -703,6 +718,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "Hyperdisk",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-hyperdisk/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "Identity And Access Management",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-identity-and-access-management/default.svg",
       "license": "Apache-2.0"
@@ -755,6 +775,11 @@
     {
       "name": "Managed Service For Microsoft Active Directory",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-managed-service-for-microsoft-active-directory/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Mandiant",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-mandiant/default.svg",
       "license": "Apache-2.0"
     },
     {
@@ -963,6 +988,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "Security Operations",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-security-operations/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "Service Discovery",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-service-discovery/default.svg",
       "license": "Apache-2.0"
@@ -1000,6 +1030,11 @@
     {
       "name": "Text To Speech",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-text-to-speech/default.svg",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Threat Intelligence",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gcp-threat-intelligence/default.svg",
       "license": "Apache-2.0"
     },
     {

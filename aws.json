@@ -1598,6 +1598,16 @@
       "license": "CC-BY-ND-2.0"
     },
     {
+      "name": "AWS Elemental Inference",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-elemental-inference/default.svg",
+      "license": "CC-BY-ND-2.0"
+    },
+    {
+      "name": "AWS FinOps Agent",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-finops-agent/default.svg",
+      "license": "CC-BY-ND-2.0"
+    },
+    {
       "name": "FreeRTOS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-freertos/default.svg",
       "license": "CC-BY-ND-2.0"
@@ -1665,6 +1675,11 @@
     {
       "name": "Virtual private cloud VPC",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-group-virtual-private-cloud-vpc/default.svg",
+      "license": "CC-BY-ND-2.0"
+    },
+    {
+      "name": "AWS Interconnect",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-interconnect/default.svg",
       "license": "CC-BY-ND-2.0"
     },
     {
@@ -3695,6 +3710,11 @@
     {
       "name": "Savings Plans",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-savings-plans/default.svg",
+      "license": "CC-BY-ND-2.0"
+    },
+    {
+      "name": "AWS Sustainability",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aws-sustainability/default.svg",
       "license": "CC-BY-ND-2.0"
     },
     {

@@ -133,6 +133,11 @@
       "license": "MIT"
     },
     {
+      "name": "Blockstream",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/blockstream/dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "bolt",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/bolt/dark.svg",
       "license": "MIT"
@@ -276,6 +281,11 @@
       "name": "Devto",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/devto/dark.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Docker",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker/dark.svg",
+      "license": "CC0-1.0"
     },
     {
       "name": "Docker (New)",
@@ -753,6 +763,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Netlify",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify/dark.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Newmont",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/newmont/dark.svg",
       "license": "Unknown"
@@ -948,8 +963,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Prisma",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma/dark.svg",
+      "name": "Prisma (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma-legacy/dark.svg",
       "license": "CC0-1.0"
     },
     {
@@ -1098,6 +1113,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "SpaceXAI",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/spacexai/dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "SPIFFE",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/spiffe/dark.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
@@ -1215,6 +1235,11 @@
     {
       "name": "Together AI",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai/dark.svg",
+      "license": "MIT"
+    },
+    {
+      "name": "Together AI (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/together-ai-legacy/dark.svg",
       "license": "MIT"
     },
     {

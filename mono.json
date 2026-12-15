@@ -1173,8 +1173,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Appwrite",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/appwrite/mono.svg",
+      "name": "Appwrite (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/appwrite-legacy/mono.svg",
       "license": "CC0-1.0"
     },
     {
@@ -3748,6 +3748,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "C#",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/csharp/mono.svg",
+      "license": "MIT"
+    },
+    {
       "name": "CSS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/css/mono.svg",
       "license": "CC0-1.0"
@@ -4415,6 +4420,11 @@
     {
       "name": "Docker",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker/mono.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Docker (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/docker-legacy/mono.svg",
       "license": "CC0-1.0"
     },
     {
@@ -11098,8 +11108,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Netlify",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify/mono.svg",
+      "name": "Netlify (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/netlify-legacy/mono.svg",
       "license": "CC0-1.0"
     },
     {
@@ -13223,8 +13233,8 @@
       "license": "CC0-1.0"
     },
     {
-      "name": "Prisma",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma/mono.svg",
+      "name": "Prisma (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/prisma-legacy/mono.svg",
       "license": "CC0-1.0"
     },
     {
@@ -13468,8 +13478,8 @@
       "license": "CC-BY-NC-ND-4.0"
     },
     {
-      "name": "Pydantic",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pydantic/mono.svg",
+      "name": "Pydantic (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pydantic-legacy/mono.svg",
       "license": "CC0-1.0"
     },
     {
@@ -18871,6 +18881,11 @@
       "name": "yabai",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/yabai/mono.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Yandex Disk",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/yadisk/mono.svg",
+      "license": "Trademark"
     },
     {
       "name": "Yale",
