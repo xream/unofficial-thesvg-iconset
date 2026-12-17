@@ -343,6 +343,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "git-incognito",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/git-incognito/wordmark-dark.svg",
+      "license": "MIT"
+    },
+    {
       "name": "GitHub",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/github/wordmark-dark.svg",
       "license": "CC0-1.0"

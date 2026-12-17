@@ -6238,6 +6238,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "git-incognito",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/git-incognito/mono.svg",
+      "license": "MIT"
+    },
+    {
       "name": "Git LFS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/git-lfs/mono.svg",
       "license": "CC0-1.0"
