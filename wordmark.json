@@ -773,6 +773,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ideogram",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram/wordmark.svg",
+      "license": "MIT"
+    },
+    {
       "name": "in-toto",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/in-toto/wordmark.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."

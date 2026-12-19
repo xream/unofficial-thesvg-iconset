@@ -7748,6 +7748,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ideogram (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram-legacy/mono.svg",
+      "license": "MIT"
+    },
+    {
       "name": "IEEE",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ieee/mono.svg",
       "license": "CC0-1.0"

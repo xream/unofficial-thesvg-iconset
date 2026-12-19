@@ -378,6 +378,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ideogram",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram/wordmark-light.svg",
+      "license": "MIT"
+    },
+    {
       "name": "imgproxy",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgproxy/wordmark-light.svg",
       "license": "Apache-2.0"
@@ -803,6 +808,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "SureThing",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/surething/wordmark-light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Tailwind CSS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tailwind-css/wordmark-light.svg",
       "license": "CC0-1.0"
@@ -951,6 +961,11 @@
       "name": "Wix",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/wix/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "XCircle",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/xcircle/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Xquik",

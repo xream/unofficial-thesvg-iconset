@@ -428,6 +428,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Ideogram",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram/wordmark-dark.svg",
+      "license": "MIT"
+    },
+    {
       "name": "imgproxy",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgproxy/wordmark-dark.svg",
       "license": "Apache-2.0"
@@ -908,6 +913,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "SureThing",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/surething/wordmark-dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Tailwind CSS",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/tailwind-css/wordmark-dark.svg",
       "license": "CC0-1.0"
@@ -1071,6 +1081,11 @@
       "name": "Wisetech Global",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/wisetech-global/wordmarkDark.svg",
       "license": "Unknown"
+    },
+    {
+      "name": "XCircle",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/xcircle/wordmark-dark.svg",
+      "license": "Trademark"
     },
     {
       "name": "Xquik",

@@ -508,6 +508,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ideogram",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram/dark.svg",
+      "license": "MIT"
+    },
+    {
       "name": "in-toto",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/in-toto/dark.svg",
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
@@ -1133,6 +1138,11 @@
       "license": "Trademark of The Linux Foundation. Used for identification under nominative fair use."
     },
     {
+      "name": "SureThing",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/surething/dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "SWR",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/swr/dark.svg",
       "license": "CC0-1.0"
@@ -1406,6 +1416,11 @@
       "name": "xAI (Grok)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/xai-grok/dark.svg",
       "license": "MIT"
+    },
+    {
+      "name": "XCircle",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/xcircle/dark.svg",
+      "license": "Trademark"
     },
     {
       "name": "XState",

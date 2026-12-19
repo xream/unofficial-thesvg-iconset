@@ -433,6 +433,11 @@
       "license": "MIT"
     },
     {
+      "name": "Ideogram",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ideogram/light.svg",
+      "license": "MIT"
+    },
+    {
       "name": "Inflection AI",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/inflection-ai/light.svg",
       "license": "MIT"
