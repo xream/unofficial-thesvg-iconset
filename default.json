@@ -319,11 +319,6 @@
     },
     {
       "name": "Amazon",
-      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amazon/default.svg",
-      "license": "Fair use"
-    },
-    {
-      "name": "Amazon",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amazon-badge/default.svg",
       "license": "CC0-1.0"
     },
@@ -4425,6 +4420,11 @@
     {
       "name": "Jaguar",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/jaguar/default.svg",
+      "license": "Trademark"
+    },
+    {
+      "name": "JaldiLo",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/jaldilo/default.svg",
       "license": "Trademark"
     },
     {

@@ -43,9 +43,24 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Ally Bank",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ally-bank/dark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Alpaca",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/alpaca/dark.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amazon/dark.svg",
+      "license": "Fair use"
+    },
+    {
+      "name": "Amazon Kindle",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/amazon-kindle/dark.svg",
+      "license": "Fair use"
     },
     {
       "name": "Amazon Web Services",
