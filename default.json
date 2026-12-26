@@ -8463,6 +8463,11 @@
       "license": "MIT"
     },
     {
+      "name": "Seonix",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/seonix/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Seoul Broadcasting System",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/seoul-broadcasting-system/default.svg",
       "license": "Public domain (logo not eligible for copyright). Trademark of Seoul Broadcasting System."
@@ -8640,6 +8645,11 @@
     {
       "name": "Slidev",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/slidev/default.svg",
+      "license": "brand-use"
+    },
+    {
+      "name": "Smarfle",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/smarfle/default.svg",
       "license": "brand-use"
     },
     {
