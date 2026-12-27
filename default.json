@@ -143,6 +143,11 @@
       "license": "brand-use"
     },
     {
+      "name": "Advanced Community",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/advanced-community/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Aer Lingus",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aer-lingus-badge/default.svg",
       "license": "CC0-1.0"
@@ -241,6 +246,11 @@
       "name": "Al Jazeera",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/al-jazeera/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Alba",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/alba/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Aldi Süd",
@@ -1633,6 +1643,11 @@
       "license": "Trademark"
     },
     {
+      "name": "CivitaiRed",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/civitaired/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Clastix",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/clastix/default.svg",
       "license": "brand-use"
@@ -2186,6 +2201,11 @@
       "name": "dbt",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/dbt/default.svg",
       "license": "brand-use"
+    },
+    {
+      "name": "Debezium",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/debezium/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Decents",
@@ -3358,6 +3378,11 @@
       "license": "Trademark of Get Glass Distribution. Used for identification under nominative fair use."
     },
     {
+      "name": "Gigabyte",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gigabyte/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Gitea",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gitea-badge/default.svg",
       "license": "CC0-1.0"
@@ -3496,6 +3521,11 @@
       "name": "Google Colaboratory",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/google-colaboratory/default.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Google Contacts (2026)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/google-contacts-2026/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Google Display & Video 360",
@@ -3701,6 +3731,11 @@
       "name": "Groups.io",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/groups-io-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "GruPay",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/grupay/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Grupo Televisa",
@@ -4408,6 +4443,11 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "J Tools",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/j-tools/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Jackett",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/jackett/default.svg",
       "license": "Trademark of Jackett contributors. Used for identification under nominative fair use."
@@ -5030,6 +5070,11 @@
     {
       "name": "Ladybird",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ladybird/default.svg",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "Ladybird (legacy)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/ladybird-legacy/default.svg",
       "license": "BSD-2-Clause"
     },
     {
@@ -7768,6 +7813,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Pzaz",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/pzaz/default.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Qantas",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/qantas-badge/default.svg",
       "license": "CC0-1.0"
@@ -8681,6 +8731,11 @@
       "name": "Snipe-IT",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/snipe-it/default.svg",
       "license": "Trademark of Snipe-IT / Grokability. Used for identification under nominative fair use."
+    },
+    {
+      "name": "Snowplow",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/snowplow/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Socket.io",
@@ -10646,6 +10701,11 @@
       "name": "Zoho",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zoho-badge/default.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Zoho Desk",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/zoho-desk/default.svg",
+      "license": "Trademark"
     },
     {
       "name": "Zohomail",

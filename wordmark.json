@@ -148,6 +148,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Augment Code",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/augment-code/wordmark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "Avanza Bank",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/avanza/wordmark.svg",
       "license": "Unknown"
@@ -1336,6 +1341,11 @@
       "name": "Paper",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/paper/wordmark.svg",
       "license": "MIT"
+    },
+    {
+      "name": "Parola",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/parola/wordmark.svg",
+      "license": "Trademark"
     },
     {
       "name": "PayPal",
