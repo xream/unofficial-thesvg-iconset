@@ -603,6 +603,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Gill Corporation",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gill-corporation/wordmark.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "GitHub",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/github/wordmark.svg",
       "license": "CC0-1.0"
@@ -1096,6 +1101,11 @@
       "name": "Mojo",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mojo/wordmark.svg",
       "license": "Trademark of Modular Inc.. Used for identification under nominative fair use."
+    },
+    {
+      "name": "Mondadori",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mondadori/wordmark.svg",
+      "license": "Trademark"
     },
     {
       "name": "Mondelez International",

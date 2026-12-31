@@ -393,6 +393,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Aider",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aider/mono.svg",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "AiHubMix (推理时代)",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/aihubmix/mono.svg",
       "license": "MIT"
@@ -6213,6 +6218,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Gill Corporation",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gill-corporation/mono.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "GIMP",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gimp/mono.svg",
       "license": "CC-BY-SA-4.0"
@@ -7836,6 +7846,11 @@
       "name": "Imgur",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgur/mono.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Imgur (2018)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgur-2018/mono.svg",
+      "license": "Trademark"
     },
     {
       "name": "ImHex",
@@ -10651,6 +10666,11 @@
       "name": "Momenteo",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/momenteo/mono.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Mondadori",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mondadori/mono.svg",
+      "license": "Trademark"
     },
     {
       "name": "Monday.com",

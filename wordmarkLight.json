@@ -298,6 +298,11 @@
       "license": "CC0-1.0"
     },
     {
+      "name": "Gill Corporation",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/gill-corporation/wordmark-light.svg",
+      "license": "Trademark"
+    },
+    {
       "name": "git-incognito",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/git-incognito/wordmark-light.svg",
       "license": "MIT"
@@ -386,6 +391,11 @@
       "name": "imgproxy",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgproxy/wordmark-light.svg",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "Imgur (2018)",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/imgur-2018/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "in-toto",
@@ -541,6 +551,11 @@
       "name": "Model Context Protocol",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/model-context-protocol/wordmark-light.svg",
       "license": "CC0-1.0"
+    },
+    {
+      "name": "Mondadori",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/mondadori/wordmark-light.svg",
+      "license": "Trademark"
     },
     {
       "name": "Mondelez International",
