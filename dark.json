@@ -553,6 +553,11 @@
       "license": "MIT"
     },
     {
+      "name": "InstaBox",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/instabox/dark.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Instatus",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/instatus/dark.svg",
       "license": "CC0-1.0"

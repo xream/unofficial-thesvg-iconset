@@ -458,6 +458,11 @@
       "license": "MIT"
     },
     {
+      "name": "InstaBox",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/instabox/wordmark-dark.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "Instagram",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/instagram/wordmark-dark.svg",
       "license": "CC0-1.0"

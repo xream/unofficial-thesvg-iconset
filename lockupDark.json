@@ -13,6 +13,11 @@
       "license": "brand-use"
     },
     {
+      "name": "InstaBox",
+      "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/instabox/lockup-dark.svg",
+      "license": "CC0-1.0"
+    },
+    {
       "name": "LangChain",
       "url": "https://raw.githubusercontent.com/glincker/thesvg/refs/heads/main/public/icons/langchain/lockup-dark.svg",
       "license": "CC0-1.0"
